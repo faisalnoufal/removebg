@@ -1,0 +1,24 @@
+# Background Removal Service Dependencies
+
+# Core dependencies
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+python-multipart==0.0.6
+
+# Image processing
+rembg[gpu]==2.0.56  # Use rembg[cpu] if no GPU available
+Pillow==10.1.0
+opencv-python==4.8.1.78
+numpy==1.26.2
+
+# Optional: For better performance
+python-dotenv==1.0.0
+aiofiles==23.2.1
+
+# Batch processing
+tqdm==4.66.1
+
+# Development dependencies (optional)
+pytest==7.4.3
+httpx==0.25.2
+requests==2.31.0
